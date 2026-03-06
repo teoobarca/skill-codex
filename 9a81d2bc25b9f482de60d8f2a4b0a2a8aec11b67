@@ -1,0 +1,26 @@
+README.md
+  e7bd40372b655be5 54
+plugins/skill-codex/skills/codex/SKILL.md
+  e7bd40372b655be5 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.8",
+  "base_commit_sha": "9a81d2bc25b9f482de60d8f2a4b0a2a8aec11b67",
+  "prompts": {
+    "e7bd40372b655be5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "49dd04f1-a739-40f2-b91e-5938a4bce589",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Hamper <74879467+teoobarca@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 4,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "messages_url": "https://usegitai.com/cas/1392b2146b1ecb81f9b91dafaecb8ab46e7314c282df910687de7d9c8d55d297"
+    }
+  }
+}
